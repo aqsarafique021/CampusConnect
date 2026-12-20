@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">CampusConnect</string>
+    <string name="college_name">National University of Pakistan Islamabad</string>
+    <string name="college_tag">Islamabad</string>
+    <string name="welcome">Welcome to CampusConnect</string>
+    <string name="about_college">National University of Pakistan Islamabad ka pocket guide. Departments dekhein, HOD se rabta karein aur university ki maloomat ek tap pe hasil karein.</string>
+    <string name="call_admission">Call Admission Office</string>
+    <string name="visit_website">Visit University Website</string>
+    <string name="notice_board">Notice Board</string>
+    <string name="home">Home</string>
+    <string name="departments">Departments</string>
+    <string name="contact">Contact</string>
+    <string name="call_dept">Call Department</string>
+    <string name="dept_web">Department Web Page</string>
+</resources>

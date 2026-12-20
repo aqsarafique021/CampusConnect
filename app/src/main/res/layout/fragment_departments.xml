@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Our Departments" android:textSize="22sp" android:textStyle="bold" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Kisi department pe click karo:" android:layout_marginBottom="12dp" />
+    <Button android:id="@+id/btnCS" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Computer Science" />
+    <Button android:id="@+id/btnPhysics" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Physics" />
+    <Button android:id="@+id/btnMath" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Mathematics" />
+    <Button android:id="@+id/btnIslamic" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Islamic Studies" />
+    <Button android:id="@+id/btnEnglish" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="English" />
+    <Button android:id="@+id/btnEco" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Economics" />
+</LinearLayout>
